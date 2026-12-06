@@ -4,13 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="030b3e29-2305-439f-bd8b-2eed72442d94" name="Changes" comment="add delta for sandbox">
-      <change afterPath="$PROJECT_DIR$/addressbook-web-tests/src/test/java/ru/stqa/pft/addressbook/tests/GroupModificationTests.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sandbox/src/main/java/ru/stqa/pft/sandbox/Equation.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sandbox/src/test/java/ru/stqa/pft/sandbox/EquationTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/addressbook-web-tests/src/test/java/ru/stqa/pft/addressbook/app/GroupHelper.java" beforeDir="false" afterPath="$PROJECT_DIR$/addressbook-web-tests/src/test/java/ru/stqa/pft/addressbook/app/GroupHelper.java" afterDir="false" />
-    </list>
+    <list default="true" id="030b3e29-2305-439f-bd8b-2eed72442d94" name="Changes" comment="add 3.1-.3.2 if else" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -347,7 +341,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795259952828</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="add 3.1-.3.2 if else">
+      <option name="closed" value="true" />
+      <created>1796289270344</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1796289270344</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -371,6 +373,7 @@
     <MESSAGE value="add firstTest" />
     <MESSAGE value="add tests for Point.java" />
     <MESSAGE value="add delta for sandbox" />
-    <option name="LAST_COMMIT_MESSAGE" value="add delta for sandbox" />
+    <MESSAGE value="add 3.1-.3.2 if else" />
+    <option name="LAST_COMMIT_MESSAGE" value="add 3.1-.3.2 if else" />
   </component>
 </project>
