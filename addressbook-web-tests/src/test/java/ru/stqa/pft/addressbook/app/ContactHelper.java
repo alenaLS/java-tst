@@ -11,7 +11,7 @@ public class ContactHelper extends HelperBase {
         super(wd);
     }
 
-    public void fillContactForm(ContactData contactData) {
+    public void fillContactForm(ContactData contactData, boolean creation) {
         typeName(By.name("firstname"), contactData.getFirstname());
         typeName(By.name("middlename"), contactData.getMiddlename());
         typeName(By.name("lastname"), contactData.getLastname());
@@ -21,7 +21,11 @@ public class ContactHelper extends HelperBase {
         typeName(By.name("home"), contactData.getNumber());
         typeName(By.name("email"), contactData.getEmail());
         click(By.name("new_group"));
-      new Select(wd.findElement(By.name("new_group"))).selectByVisibleText("test1");
+
+        if (isElementPresent(By.name("new_group"))) {
+            new Select(wd.findElement(By.name("new_group"))).selectByVisibleText(contactData.getGroup());
+        }
+
     }
 
     public void click(By locator) {
